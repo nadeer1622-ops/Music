@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เฟรมบน</title>
+    <style>
+        * { box-sizing: border-box; }
+        html, body { margin: 0; min-height: 100%; }
+        body { background: #fff; color: #000; font-family: "TH Kodchasal", "Leelawadee UI", Tahoma, sans-serif; }
+        a:link { color: #0000ee; }
+        a:visited { color: #551a8b; }
+        a:focus-visible { outline: 2px solid #0000ee; outline-offset: 2px; }
+        .header-page { overflow: hidden; }
+        .banner { padding-top: 50px; overflow: hidden; width: 100%; }
+        .moving-title { position: relative; left: 100%; margin: 0; font-size: 64px; font-weight: bold; white-space: nowrap; width: max-content; animation: move-title 10s linear -4s infinite; }
+        @keyframes move-title { from { transform: translateX(0); } to { transform: translateX(calc(-100vw - 100%)); } }
+    </style>
+</head>
+<body class="header-page">
+    <header class="banner">
+        <h1 class="moving-title">Music</h1>
+    </header>
+</body>
+</html>
